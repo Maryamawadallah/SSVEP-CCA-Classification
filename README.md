@@ -136,19 +136,7 @@ After evaluating multiple configurations, the following settings produced the be
 | Best Subject | 100.0% |
 | Worst Subject | 53.9% |
 
-### Visualizations
 
-**Per-Subject Accuracy**
-![Accuracy Bar Chart](figures/fig1_accuracy_bar.png)
-
-**Raw vs Filtered EEG Signal**
-![Raw vs Filtered](figures/fig2_raw_vs_filtered.png)
-
-**Power Spectral Density — SSVEP Response**
-![PSD](figures/fig3_psd.png)
-
-**CCA Correlation Matrix**
-![CCA Heatmap](figures/fig4_cca_heatmap.png)
 
 ### Comparison with Baseline CCA Configurations
 
